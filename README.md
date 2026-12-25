@@ -35,7 +35,7 @@ TrailGuard는 순찰과 발견, 기록을 드론과 관제 시스템이 맡고, 
 ## 동작 흐름
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[순찰 경로 입력] --> B[자율 순찰]
     B --> C{사람 탐지}
     C -- 없음 --> B
@@ -50,7 +50,7 @@ flowchart LR
 ## 시스템 구조
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Drone[드론]
         CAM[RealSense D455] --> PI[Raspberry Pi 5<br/>YOLOv8n]
         PI -- MAVLink 정지 신호 --> FC[Pixhawk Cube Orange+<br/>ArduPilot]
